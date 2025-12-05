@@ -126,7 +126,5 @@ This project is open-source and free for educational and research purposes.
 
 - Kaggle data contributors  
 - Scikit-learn, XGBoost, LightGBM, CatBoost communities  
-
-
-## 🧠 Project Workflow
+  
 
